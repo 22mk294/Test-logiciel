@@ -1,0 +1,25 @@
+### demarrer le serveur php -S localhost:8000 -t public
+
+### Tester la création d'une nouvelle tache
+
+POST http://localhost:8000/api/tasks
+Content-Type: application/json
+
+{
+    "title": "Faire les courses"
+}
+
+
+### Tester la création d'une tache avec un titre court
+
+POST http://localhost:8000/api/tasks
+Content-Type: application/json
+
+{
+    "title": "abc"
+}
+
+### Recupérer toutes les taches
+
+GET http://localhost:8000/api/tasks
+Accept: application/json
